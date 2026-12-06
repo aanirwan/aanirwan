@@ -30,7 +30,7 @@ Indonesian blockchain community builder, focused on testnets, node operations, a
 
 **Personal**
 
-[![X](https://img.shields.io/badge/X-0xAnCrypto-black?logo=x)](https://twitter.com/0xAnCrypto)
+[![X](https://img.shields.io/badge/X-5i4an-black?logo=x)](https://x.com/5i4an)
 [![Telegram](https://img.shields.io/badge/Telegram-AAN-26A5E4?logo=telegram)](https://t.me/naruto8987)
 
 **CryptoDropsID**
