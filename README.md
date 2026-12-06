@@ -1,20 +1,39 @@
-# Hi, introduce me  AAN IRWAN 
+# Hi, I'm Aan Irwan 👋
 
-## About me
-I founded the [CryptoDropsID](https://twitter.com/cryptodropsid) community. [CryptoDropsID](https://twitter.com/cryptodropsid) a place to discuss blockchain technology and crypto enthusiast groups from Indonesia
+**Founder of CryptoDropsID · Node Operator & Validator**
 
-## We also serve as Validators And Node Operators
-currently we are validating on various chains such as Dymension, KYVE, Celestia Light Node and will add more in the future
+Indonesian blockchain community builder, focused on testnets, node operations, and validators. I run CryptoDropsID since January 2022 — a place for Indonesians to learn and discuss blockchain technology and crypto.
 
-## Media Me 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/X_logo_2023.svg/180px-X_logo_2023.svg.png" alt="Logo MySQL" width="15" height="15">  [AAN](https://twitter.com/0xAnCrypto)
+---
 
+## 🛡️ Validator & Node Portfolio
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/182px-Telegram_2019_Logo.svg.png" alt="Logo Telegram" width="15" height="15"> [AAN](https://t.me/naruto8987)
+| Network | Role |
+| ------- | ---- |
+| Dymension | Validator (Testnet) |
+| Avail | Validator (Testnet) |
+| Celestia | Light Node |
+| Namada | Community Builder |
+| Initia | Testnet Participant |
 
-## Media CryptoDropsID
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/X_logo_2023.svg/180px-X_logo_2023.svg.png" alt="Logo MySQL" width="15" height="15"> [CryptoDropsID](https://twitter.com/cryptodropsid)
+---
 
+## 📊 GitHub Stats
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Telegram_2019_Logo.svg/182px-Telegram_2019_Logo.svg.png" alt="Logo Telegram" width="15" height="15"> [CryptoDropsID](https://t.me/CryptodropsID)
+![Aan's GitHub stats](https://github-readme-stats.vercel.app/api?username=aanirwan&show_icons=true&theme=dark)
 
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aanirwan&layout=compact&theme=dark)
+
+---
+
+## 🌐 Connect with Me
+
+**Personal**
+
+[![X](https://img.shields.io/badge/X-0xAnCrypto-black?logo=x)](https://twitter.com/0xAnCrypto)
+[![Telegram](https://img.shields.io/badge/Telegram-AAN-26A5E4?logo=telegram)](https://t.me/naruto8987)
+
+**CryptoDropsID**
+
+[![X](https://img.shields.io/badge/X-CryptoDropsID-black?logo=x)](https://twitter.com/cryptodropsid)
+[![Telegram](https://img.shields.io/badge/Telegram-CryptoDropsID-26A5E4?logo=telegram)](https://t.me/CryptodropsID)
