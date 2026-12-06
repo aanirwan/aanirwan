@@ -20,9 +20,9 @@ Indonesian blockchain community builder, focused on testnets, node operations, a
 
 ## 📊 GitHub Stats
 
-![Aan's GitHub stats](https://github-readme-stats.vercel.app/api?username=aanirwan&show_icons=true&theme=dark)
+![GitHub followers](https://img.shields.io/github/followers/aanirwan?style=social)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=aanirwan&layout=compact&theme=dark)
+![GitHub stars](https://img.shields.io/github/stars/aanirwan/aanirwan?style=social)
 
 ---
 
